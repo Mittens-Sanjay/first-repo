@@ -1,0 +1,2 @@
+Hi Sanjay im learnig how pull, push, fork, etc. works on git and git hub 
+and ill contribute to your repository as a learning process.
